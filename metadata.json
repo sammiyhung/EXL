@@ -1,0 +1,6 @@
+{
+  "name": "EXL — Exceptional Leather Apparels",
+  "description": "The EXL Carryverse: an interactive luxury leather craftsmanship showcase, 360-degree 3D bag stage, expandable product universe, and custom studio for Exceptional Leather Apparels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

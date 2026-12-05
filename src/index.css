@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-espresso: #1A110B;
+  --color-umber: #4A3528;
+  --color-cognac: #8B4A24;
+  --color-bronze: #9A7039;
+  --color-champagne: #C8A26B;
+  --color-ivory: #F6F1E7;
+  --color-parchment: #FAF7F1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F1E7;
+    color: #1A110B;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Tactile fine grain overlay for atmospheric depth without flat color blocks */
+.leather-grain-overlay {
+  background-image: radial-gradient(rgba(139, 74, 36, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(26, 17, 11, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Custom subtle scrollbars for warm light theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFE7DA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7B8A3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B4A24;
+}
+
+@keyframes thresholdGlide {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
